@@ -43,8 +43,6 @@ I focus on turning prototypes into reliable, tested software — combining **Pyt
   - AWS Academy Graduate — Cloud Architecting
   - Cloud Technical Series Dec 2026 — Labs: OnAir Edition (Google Cloud, Credly)
   - NPTEL Cloud Computing (65%)
-  - 30-day Full Stack Development & Data Analytics Masterclasses
-  - Web Development using Java (Live Wire)
 - **UI/UX & Accessibility:**
   - Infosys Foundation Finishing School (A-Grade UI/UX & Usability Testing)
   - Adobe Digital Academy — *Making Accessible Designs* (UDIN: `682142358323`)
