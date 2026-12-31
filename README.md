@@ -2,7 +2,7 @@
 
 # Hey, I'm Reethu  👋
 
-**Applied AI/ML Engineer | Python & Backend | UI/UX & Accessibility**
+**Applied AI/ML Engineer | Python & Backend | UI/UX & Accessibility**https://github.com/ReethusriN/Reethu-/edit/main/README.md
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/reethu-s-81a43a261)
 [![Email](https://img.shields.io/badge/EMAIL-CONTACT-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:reethusri.n.m@gmail.com)
@@ -38,6 +38,13 @@ I focus on turning prototypes into reliable, tested software — combining **Pyt
 
 ## 📜 Certifications & Highlights
 
-- **Adobe Digital Academy** — *Making Accessible Designs* (UDIN: `682142358323`)
-- **Infosys Foundation Finishing School** — A-Grade in UI/UX & Usability Testing
-- **AWS Academy** — Cloud Architecting
+- **AI, Cloud & DevOps:**
+  - NCVET AI DevOps Engineer (B-Grade)
+  - AWS Academy Graduate — Cloud Architecting
+  - Cloud Technical Series Dec 2026 — Labs: OnAir Edition (Google Cloud, Credly)
+  - NPTEL Cloud Computing (65%)
+  - 30-day Full Stack Development & Data Analytics Masterclasses
+  - Web Development using Java (Live Wire)
+- **UI/UX & Accessibility:**
+  - Infosys Foundation Finishing School (A-Grade UI/UX & Usability Testing)
+  - Adobe Digital Academy — *Making Accessible Designs* (UDIN: `682142358323`)
